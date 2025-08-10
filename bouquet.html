@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quer namorar comigo?</title>
+<style>
+  body {
+    font-family: sans-serif;
+    text-align: center;
+  }
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  #nao {
+    position: relative;
+  }
+</style>
+</head>
+<body>
+  <h1>Quer namorar comigo?</h1>
+  <div class="buttons">
+    <button id="sim">Sim</button>
+    <button id="nao">Não</button>
+  </div>
+
+  <script>
+    const naoButton = document.getElementById('nao');
+    const simButton = document.getElementById('sim');
+
+    naoButton.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - naoButton.offsetWidth);
+      const y = Math.random() * (window.innerHeight - naoButton.offsetHeight);
+      naoButton.style.left = `${x}px`;
+      naoButton.style.top = `${y}px`;
+      naoButton.style.position = 'absolute';
+    });
+
+    simButton.addEventListener('click', () => {
+      alert('Aeeeee! 🎉🥳 Vamos namorar! ❤️');
+    });
+  </script>
+</body>
+</html>
